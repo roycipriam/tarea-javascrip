@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicios JavaScript</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Resultados de los ejercicios</h1>
+    <div id="resultado"></div>
+
+    <script>
+        let salida = "";
+
+        // 1
+        let nombre = "Roy";
+        salida += "1. Nombre: " + nombre + "<br>";
+
+        // 2
+        let a = 5, b = 3;
+        salida += "2. Suma: " + (a + b) + "<br>";
+
+        // 3
+        let edad = 20;
+        salida += "3. Edad: " + edad + "<br>";
+
+        // 4
+        let numero = 123;
+        salida += "4. Cadena: " + numero.toString() + "<br>";
+
+        // 5
+        const PI = 3.1416;
+        salida += "5. PI: " + PI + "<br>";
+
+        // 6
+        let base = 10, altura = 5;
+        salida += "6. Área: " + (base * altura) + "<br>";
+
+        // 7
+        salida += "7. Residuo: " + (10 % 3) + "<br>";
+
+        // 8
+        let contador = 1;
+        contador++;
+        salida += "8. Incremento: " + contador + "<br>";
+
+        // 9
+        salida += "9. Comparaciones: " + (5 > 3) + ", " + (5 < 3) + ", " + (5 == 5) + "<br>";
+
+        // 10
+        let num = 12;
+        salida += "10. Mayor que 10: " + (num > 10 ? "Sí" : "No") + "<br>";
+
+        // 11
+        let n = 7;
+        salida += "11. " + (n % 2 == 0 ? "Par" : "Impar") + "<br>";
+
+        // 12
+        let edadPersona = 18;
+        salida += "12. " + (edadPersona >= 18 ? "Mayor de edad" : "Menor de edad") + "<br>";
+
+        // 13
+        let x = 8, y = 10;
+        salida += "13. " + (x > y ? "x mayor" : "y mayor") + "<br>";
+
+        // 14
+        let nota = 15;
+        salida += "14. " + (nota >= 11 ? "Aprobado" : "Desaprobado") + "<br>";
+
+        // 15
+        let dia = 3;
+        let nombreDia;
+        switch(dia){
+            case 1: nombreDia = "Lunes"; break;
+            case 2: nombreDia = "Martes"; break;
+            case 3: nombreDia = "Miércoles"; break;
+            case 4: nombreDia = "Jueves"; break;
+            case 5: nombreDia = "Viernes"; break;
+            case 6: nombreDia = "Sábado"; break;
+            case 7: nombreDia = "Domingo"; break;
+            default: nombreDia = "Inválido";
+        }
+        salida += "15. Día: " + nombreDia + "<br>";
+
+        // 16
+        salida += "16. For 1-10: ";
+        for(let i=1; i<=10; i++){
+            salida += i + " ";
+        }
+        salida += "<br>";
+
+        // 17
+        let suma = 0;
+        for(let i=1; i<=100; i++){
+            suma += i;
+        }
+        salida += "17. Suma 1-100: " + suma + "<br>";
+
+        // 18
+        salida += "18. Tabla del 5:<br>";
+        for(let i=1; i<=10; i++){
+            salida += "5 x " + i + " = " + (5*i) + "<br>";
+        }
+
+        // 19
+        salida += "19. While 10-1: ";
+        let i = 10;
+        while(i >= 1){
+            salida += i + " ";
+            i--;
+        }
+        salida += "<br>";
+
+        // 20
+        let arreglo = ["Manzana", "Pera", "Uva"];
+        salida += "20. Arreglo: ";
+        for(let j=0; j<arreglo.length; j++){
+            salida += arreglo[j] + " ";
+        }
+
+        document.getElementById("resultado").innerHTML = salida;
+    </script>
+
+</body>
+</html>
